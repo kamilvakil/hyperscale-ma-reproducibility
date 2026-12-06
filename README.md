@@ -45,7 +45,7 @@ The full run takes about 12 minutes on a laptop; steps 02 and 03b account for mo
 
 ## Outputs included in this deposit
 
-`results/`, `figures/`, `manuscript/` and `verification/` hold the outputs of the run used for the submitted manuscript. To confirm that a rerun reproduces them, run `sha256sum -c results/CHECKSUMS.sha256` from the package root after `run_all.py` finishes. Python and library versions can change the CSVs at the last floating-point digit; any such difference does not affect a reported value. Figure PDFs embed a creation timestamp and so are not checksummed; the PNGs are reproduced byte for byte.
+`results/`, `figures/`, `manuscript/` and `verification/` hold the outputs of the run used for the submitted manuscript. To confirm that a rerun reproduces them, run `sha256sum -c results/CHECKSUMS.sha256` from the package root after `run_all.py` finishes. Python and library versions can change the CSVs at the last floating-point digit; any such difference does not affect a reported value. Figures are not checksummed: PDF, SVG and PNG files embed metadata (timestamps, library versions, element IDs) that changes between runs. The rendered PNGs of v1.0.0 and v1.0.1 are identical pixel for pixel.
 
 ## Key conventions
 
@@ -71,7 +71,8 @@ Code drafting, data cross-checking and language editing were assisted by Anthrop
 
 - v1.0.1 (this release): adds the EPA AVERT 2023 observation-based marginal check (step 3c), the LRMER horizon-weighting check (step 3b), the independent recomputation workbook (step 7) and a complete numbers trace. No result reported in v1.0.0 changes.
 - v1.0.0: archived on Zenodo, https://doi.org/10.5281/zenodo.24887322.
+- Source repository: https://github.com/kamilvakil/hyperscale-ma-reproducibility
 
 ## Citation
 
-See `CITATION.cff`, or cite the Zenodo DOI of this record.
+See `CITATION.cff`. The archived version 1.0.0 has the DOI https://doi.org/10.5281/zenodo.24887322.
