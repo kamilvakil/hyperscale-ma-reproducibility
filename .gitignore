@@ -1,0 +1,9 @@
+# Third-party inputs are not redistributed: download them as listed in data/MANIFEST.md
+data/raw/**/*
+!data/raw/**/
+!data/raw/**/PLACE_FILES_HERE.txt
+# Cached intermediates written by step 0
+data/interim/*.pkl
+__pycache__/
+*.pyc
+.DS_Store
