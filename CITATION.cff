@@ -4,6 +4,7 @@ title: "Reproducibility package: The below-average carbon intensity of US hypers
 version: 1.0.1
 date-released: 2026-12-06
 license: MIT
+repository-code: "https://github.com/kamilvakil/hyperscale-ma-reproducibility"
 authors:
   - family-names: Vakil
     given-names: Mohd Kamil
