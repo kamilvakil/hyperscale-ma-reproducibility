@@ -1,0 +1,43 @@
+{
+  "upload_type": "software",
+  "title": "Reproducibility package: The below-average carbon intensity of US hyperscale data centres is largely a Pacific Northwest effect",
+  "version": "1.0.1",
+  "creators": [
+    {
+      "name": "Vakil, Mohd Kamil",
+      "orcid": "0000-0001-6504-3296",
+      "affiliation": "HMR Environmental Engineering Consultants, Muscat, Oman; Indian Institute of Technology Kanpur, India"
+    }
+  ],
+  "description": "<p>Code, derived results, figures and source data for a Matters Arising on Guidi et al. (2026), Nature Sustainability, doi:10.1038/s41893-026-01985-7. Holding the authors' published central balancing-authority and state loads fixed (81.76 TWh), the pipeline re-evaluates the hyperscale-weighted CO2 intensity under eGRID2023 total-output rates, Open Grid Emissions 2023 consumption-based rates, NREL Cambium 2024 average, short-run marginal and long-run marginal rates across 3,672 specifications, and EPA AVERT 2023 observation-based marginal rates (Cambium: 8 scenarios, CO2 and CO2e, 18-region and 133-node resolution, levelization settings and alternative state-to-node mappings). It reproduces the published BA rates to floating-point precision and writes every number, figure and table in the manuscript.</p><p>Third-party inputs are not redistributed; data/MANIFEST.md lists their sources and SHA-256 checksums. Code: MIT. Derived outputs: CC BY 4.0. Code drafting, data cross-checking and language editing were assisted by Anthropic's Claude and verified by the author.</p>",
+  "access_right": "open",
+  "license": "mit",
+  "keywords": [
+    "data centres",
+    "hyperscale",
+    "grid emission factors",
+    "marginal emission rates",
+    "attributional accounting",
+    "consequential accounting",
+    "Cambium",
+    "eGRID",
+    "Open Grid Emissions",
+    "Matters Arising"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41893-026-01985-7",
+      "relation": "references",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    },
+    {
+      "identifier": "10.5281/zenodo.22052851",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ],
+  "language": "eng",
+  "notes": "v1.0.1 changes no result reported in v1.0.0. It adds step 3b (LRMER statistics with load levelized over the horizon), step 3c (EPA AVERT 2023 observation-based marginal cross-check) and step 7 (an independent recomputation workbook with live formulas), extends results/manuscript_numbers_trace.csv to every number in the manuscript main text and Methods, computes load shares from full-precision loads, documents the dispersion statistic, fixes CITATION.cff and README text, and removes an internal upload checklist. v1.0.0: https://doi.org/10.5281/zenodo.24887322."
+}
