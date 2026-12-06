@@ -1,0 +1,53 @@
+quantity,source_file,field_or_filter,value
+published gap %,table_frameworks.csv,framework==eGRID published; pct,-9.779186353750813
+PNW share of HDC load %,moesm6 state_summary,OR+WA electricity_twh / total,16.7
+PNW eGRID rate g/kWh,table_frameworks.csv,pnw,99.17328185075668
+PNW vs national %,table_frameworks.csv,pnw_pct,-71.50194267127175
+rest-of-US eGRID g/kWh,v2_consts.json,egrid_rest,357.03284557116876
+US ex-OR/WA eGRID g/kWh,v2_consts.json,egrid_us_exPNW_plants,355.9810739999638
+US ex-PNW BAs eGRID g/kWh,v2_consts.json,egrid_us_exPNW_BAs,355.13626894021775
+rest-of-US eGRID %,v2_consts.json,egrid_rest/egrid_us_exPNW_plants-1,0.29545715995145105
+rest-of-US OGE %,v2_consts.json,oge_rest/egrid_us_exPNW_plants-1,0.9196086569272621
+OGE national % (PUDs 0 / BPAT),table_frameworks.csv,rows 1-2 pct,-7.68 / -6.50
+Loudoun node p99 AER vs national %,fig2a_nodes.csv,VA AERp,-38.654096228868674
+node AER all-load range under VA/OH remaps %,node_mapping_sensitivity.csv,"aer_pct min/max VA,OH rows",-25.5 / 6.3
+node AER rest-of-US range %,node_mapping_sensitivity.csv,aer_rest min/max,-15.2 / 21.6
+Grant-Douglas node p4 AER / SRMER,fig2a_nodes.csv,"WA AER, SRMER",0.0 / 448.5
+SRMER runs,envelope_all.csv,metric==SRMER,272
+SRMER all-load range %,envelope_all.csv,pct,-2.54 / 1.88
+SRMER max under VA/OH/OR/WA remaps %,node_mapping_sensitivity.csv,srmer_pct max,2.817351423765735
+SRMER rest-of-US range %,envelope_all.csv,rest_pct_like,2.1 / 5.6
+CV SRMER / LRMER / AER %,envelope_all.csv,cv,12.1-19.1 / 22.4-40.0 / 36.0-55.2
+SRMER rest-of-US range incl. VA/OH/OR/WA remaps %,envelope_all.csv + node_mapping_sensitivity.csv,"rest_pct_like, srmer_rest",2.1 / 5.8
+"central 2025 SRMER z, region / node (MidCase, CO2, base mapping)",envelope_all.csv,"MidCase, base, CO2, SRMER, GEA / ReEDS",-0.007 / 0.025
+eGRID share above 1.1x national %,ed_table1_ba.csv,TWh where eGRID_TO > 1.1 x 348.0,21.14693465903048
+eGRID z,v2_consts.json,egrid_z,-0.25880986140331386
+SRMER z range,envelope_all.csv,z,-0.19 / 0.10
+LRMER z range,envelope_all.csv,z,-0.38 / 0.11
+LRMER runs,envelope_all.csv,metric==LRMER,3264
+LRMER 7-scenario range %,envelope_all.csv,pct,-4.64 / 3.76
+LowRECost_HighNGPrice range %,envelope_all.csv,pct,-9.02 / -0.92
+LowRECost_HighNGPrice runs below -5%,envelope_all.csv,pct<-5,181 of 408
+"share above national, eGRID/OGE %",table_frameworks.csv,share_above,23.371619527656083
+share marginal range %,envelope_all.csv,"share, metric!=AER",17.4 / 76.8
+share Cambium AER range %,envelope_all.csv,"share, AER",30.1 / 60.8
+HDCs and BAs in the central inventory,moesm6 ba_summary,sum n_facilities; rows,403 / 23
+Grant + Douglas PUD facilities / TWh,ed_table1_ba.csv,"GCPD+DOPD HDCs, TWh",21 / 2.43
+"load-weighted contribution to published gap, PNW / rest (pp)",table_frameworks.csv + v2_consts.json,share x (rate/348 - 1),-11.94 / 2.16
+PACW eGRID -> OGE g/kWh,ed_table1_ba.csv,"PACW eGRID_TO, OGE_consumed",139.2 -> 178.6
+BPAT eGRID -> OGE g/kWh,ed_table1_ba.csv,"BPAT eGRID_TO, OGE_consumed",96.4 -> 137.6
+HDC load share with OGE consumed rates %,ed_table1_ba.csv + moesm6 ba_summary,MOESM6 TWh where OGE_consumed present,83.30864928176436
+non-PNW BAs without OGE data: count / TWh / share of non-PNW load %,ed_table1_ba.csv,"OGE_consumed missing, excl. GCPD DOPD PSEI PGE",9 / 11.09 / 16.3
+VA / OH node AER g/kWh,fig2a_nodes.csv,"VA, OH AER",188.7 / 539.3
+OR / WA node AER vs national % (range),fig2a_nodes.csv,"OR, WA AERp",-90.3 / -100.0
+OR / WA node SRMER vs national %,fig2a_nodes.csv,"OR, WA SRp",-24.8 / -28.5
+VA node SRMER vs national %,fig2a_nodes.csv,VA SRp,-2.3266932270916363
+Cambium national 2025 AER g/kWh,envelope_all.csv,MidCase AER CO2 us,307.6
+LowRECost_HighNGPrice minimum: years / r / level / gas,envelope_all.csv,argmin pct,15 / 0.07 / GEA / CO2e
+horizon-weighted load: max |change| all-load % / z / rest-of-US LRMER pp,lrmer_horizon_weight_check.csv,horizon minus start-year weights,0.0e+00 / 0.0031 / 0.80
+AVERT Uniform EE HDC vs national % (range over region assignments),avert_check.csv,category Uniform EE,3.14 / 3.77
+AVERT Uniform EE z (range),avert_check.csv,category Uniform EE,0.191 / 0.229
+AVERT Uniform EE PNW vs national %,avert_check.csv,"category Uniform EE, base",12.210442798269572
+AVERT all profiles HDC vs national % (range),avert_check.csv,all categories and mappings,2.35 / 3.77
+AVERT national recomputed vs published lb/MWh,avert_check.csv,Uniform EE,1429.58 / 1429.48
+"inventory: 67.7-98.7 TWh, 21.2-31.0 Mt, 54% fossil share","Guidi et al. (2026), quoted",not recomputed,as published

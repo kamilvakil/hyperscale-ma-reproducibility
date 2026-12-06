@@ -1,0 +1,1 @@
+Place the files listed for data/raw/cambium/ in data/MANIFEST.md here.

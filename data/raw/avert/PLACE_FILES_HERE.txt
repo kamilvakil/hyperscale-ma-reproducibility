@@ -1,0 +1,1 @@
+Place avert_emission_rates_04-11-24_0.xlsx here (EPA AVERT v4.3 avoided emission rates 2017-2023). See data/MANIFEST.md.

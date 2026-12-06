@@ -1,0 +1,6 @@
+# Tested with Python 3.13.18
+pandas==3.0.5
+numpy==2.5.3
+matplotlib==3.11.2
+openpyxl==3.1.5
+python-docx>=1.1  # only for src/06_typeset_docx.py

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it as below, using the DOI shown on its Zenodo record."
+title: "Reproducibility package: The below-average carbon intensity of US hyperscale data centres is largely a Pacific Northwest effect"
+version: 1.0.1
+date-released: 2026-12-06
+license: MIT
+authors:
+  - family-names: Vakil
+    given-names: Mohd Kamil
+    orcid: "https://orcid.org/0000-0001-6504-3296"
+    affiliation: "HMR Environmental Engineering Consultants, Muscat, Oman; Indian Institute of Technology Kanpur, India"
+keywords:
+  - data centres
+  - grid emission factors
+  - marginal emission rates
+  - attributional accounting
+  - Cambium
+  - eGRID
+  - Open Grid Emissions
+references:
+  - type: article
+    title: "Assessing the carbon emissions and energy consumption of US hyperscale data centres"
+    authors:
+      - family-names: Guidi
+        given-names: Gianluca
+    journal: "Nature Sustainability"
+    year: 2026
+    doi: "10.1038/s41893-026-01985-7"
